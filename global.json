@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T17:29:59+08:00",
+ "generatedAt": "2026-12-16T17:51:49+08:00",
  "usSession": "2026-12-15",
  "items": [
   {
@@ -93,11 +93,11 @@
    "sym": "ESH27.CME",
    "name": "標普期貨",
    "date": "2026-12-16",
-   "time": "2026-12-16T17:19+08:00",
-   "price": 7012.0,
+   "time": "2026-12-16T17:41+08:00",
+   "price": 7014.5,
    "prev": 6959.75,
-   "change": 52.25,
-   "changePct": 0.75,
+   "change": 54.75,
+   "changePct": 0.79,
    "contract": "ESH27.CME"
   },
   {
@@ -105,11 +105,11 @@
    "sym": "NQH27.CME",
    "name": "那指期貨",
    "date": "2026-12-16",
-   "time": "2026-12-16T17:19+08:00",
-   "price": 26313.0,
+   "time": "2026-12-16T17:41+08:00",
+   "price": 26321.5,
    "prev": 26016.25,
-   "change": 296.75,
-   "changePct": 1.14,
+   "change": 305.25,
+   "changePct": 1.17,
    "contract": "NQH27.CME"
   },
   {
@@ -117,11 +117,11 @@
    "sym": "CLF27.NYM",
    "name": "WTI原油",
    "date": "2026-12-16",
-   "time": "2026-12-16T17:19+08:00",
-   "price": 76.39,
+   "time": "2026-12-16T17:41+08:00",
+   "price": 76.35,
    "prev": 76.08,
-   "change": 0.31,
-   "changePct": 0.41,
+   "change": 0.27,
+   "changePct": 0.35,
    "contract": "CLF27.NYM"
   },
   {
@@ -129,11 +129,11 @@
    "sym": "BZH27.NYM",
    "name": "布蘭特原油",
    "date": "2026-12-16",
-   "time": "2026-12-16T17:19+08:00",
-   "price": 82.19,
+   "time": "2026-12-16T17:41+08:00",
+   "price": 82.22,
    "prev": 81.78,
-   "change": 0.41,
-   "changePct": 0.5,
+   "change": 0.44,
+   "changePct": 0.54,
    "contract": "BZH27.NYM"
   },
   {
@@ -146,27 +146,27 @@
    "prev": 323.2,
    "change": -5.79,
    "changePct": -1.79,
-   "twdRate": 33.084,
-   "twdEquiv": 2100.2,
+   "twdRate": 33.072,
+   "twdEquiv": 2099.5,
    "twClose": 2020.0,
    "twDate": "2026-12-16",
-   "premiumPct": 4.0
+   "premiumPct": 3.9
   },
   {
    "group": "twFut",
    "sym": "TWNZ26",
    "name": "富台期",
    "date": "2026-12-16",
-   "time": "2026-12-16T17:09+08:00",
-   "price": 3143.5,
+   "time": "2026-12-16T17:36+08:00",
+   "price": 3145.25,
    "prev": 3129.0,
-   "change": 14.5,
-   "changePct": 0.46,
+   "change": 16.25,
+   "changePct": 0.52,
    "contract": "TWNZ26.SGX",
    "session": "夜間盤",
    "baseDate": "2026-12-16",
    "tmfBase": 36909.0,
-   "tmfEquiv": 37080
+   "tmfEquiv": 37101
   }
  ],
  "estimate": null,
