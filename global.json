@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T05:21:27+08:00",
+ "generatedAt": "2026-12-24T09:28:56+08:00",
  "usSession": "2026-12-23",
  "items": [
   {
@@ -7,44 +7,44 @@
    "sym": "^SOX",
    "name": "費城半導體",
    "date": "2026-12-23",
-   "time": "2026-12-24T05:21+08:00",
+   "time": "2026-12-24T06:15+08:00",
    "price": 9831.265,
-   "prev": 10125.6201,
-   "change": -294.3551,
-   "changePct": -2.91
+   "prev": 9662.6396,
+   "change": 168.6254,
+   "changePct": 1.75
   },
   {
    "group": "us",
    "sym": "^IXIC",
    "name": "那斯達克",
    "date": "2026-12-23",
-   "time": "2026-12-24T05:21+08:00",
+   "time": "2026-12-24T06:15+08:00",
    "price": 25028.963,
-   "prev": 25017.2793,
-   "change": 11.6837,
-   "changePct": 0.05
+   "prev": 24745.9805,
+   "change": 282.9825,
+   "changePct": 1.14
   },
   {
    "group": "us",
    "sym": "^GSPC",
    "name": "標普500",
    "date": "2026-12-23",
-   "time": "2026-12-24T05:20+08:00",
+   "time": "2026-12-24T05:31+08:00",
    "price": 7378.44,
-   "prev": 7349.1602,
-   "change": 29.2798,
-   "changePct": 0.4
+   "prev": 7318.0698,
+   "change": 60.3702,
+   "changePct": 0.82
   },
   {
    "group": "us",
    "sym": "^DJI",
    "name": "道瓊",
    "date": "2026-12-23",
-   "time": "2026-12-24T05:20+08:00",
+   "time": "2026-12-24T05:35+08:00",
    "price": 50106.46,
-   "prev": 49799.8281,
-   "change": 306.6319,
-   "changePct": 0.62
+   "prev": 49781.2305,
+   "change": 325.2295,
+   "changePct": 0.65
   },
   {
    "group": "rates",
@@ -53,8 +53,8 @@
    "date": "2026-12-23",
    "time": "2026-12-24T03:59+08:00",
    "price": 5.028,
-   "prev": 5.01,
-   "changeBp": 1.8
+   "prev": 5.011,
+   "changeBp": 1.7
   },
   {
    "group": "rates",
@@ -63,40 +63,40 @@
    "date": "2026-12-23",
    "time": "2026-12-24T03:59+08:00",
    "price": 5.426,
-   "prev": 5.399,
-   "changeBp": 2.7
+   "prev": 5.41,
+   "changeBp": 1.6
   },
   {
    "group": "asia",
    "sym": "^N225",
    "name": "日經225",
-   "date": "2026-12-23",
-   "time": "2026-12-23T14:45+08:00",
-   "price": 60196.63,
-   "prev": 61438.7617,
-   "change": -1242.1317,
-   "changePct": -2.02
+   "date": "2026-12-24",
+   "time": "2026-12-24T09:13+08:00",
+   "price": 60520.63,
+   "prev": 61013.6016,
+   "change": -492.9716,
+   "changePct": -0.81
   },
   {
    "group": "asia",
    "sym": "^KS11",
    "name": "韓國KOSPI",
-   "date": "2026-12-23",
-   "time": "2026-12-23T19:05+08:00",
-   "price": 5223.44,
-   "prev": 5290.3398,
-   "change": -66.8998,
-   "changePct": -1.26
+   "date": "2026-12-24",
+   "time": "2026-12-24T09:08+08:00",
+   "price": 5246.86,
+   "prev": 5173.4102,
+   "change": 73.4498,
+   "changePct": 1.42
   },
   {
    "group": "usFut",
    "sym": "ESH27.CME",
    "name": "標普期貨",
    "date": "2026-12-23",
-   "time": "2026-12-24T05:11+08:00",
-   "price": 7446.25,
+   "time": "2026-12-24T09:18+08:00",
+   "price": 7446.0,
    "prev": 7383.5,
-   "change": 62.75,
+   "change": 62.5,
    "changePct": 0.85,
    "contract": "ESH27.CME"
   },
@@ -105,11 +105,11 @@
    "sym": "NQH27.CME",
    "name": "那指期貨",
    "date": "2026-12-23",
-   "time": "2026-12-24T05:11+08:00",
-   "price": 28176.5,
+   "time": "2026-12-24T09:18+08:00",
+   "price": 28114.25,
    "prev": 27814.5,
-   "change": 362.0,
-   "changePct": 1.3,
+   "change": 299.75,
+   "changePct": 1.08,
    "contract": "NQH27.CME"
   },
   {
@@ -117,11 +117,11 @@
    "sym": "CLG27.NYM",
    "name": "WTI原油",
    "date": "2026-12-23",
-   "time": "2026-12-24T05:11+08:00",
-   "price": 81.28,
+   "time": "2026-12-24T09:18+08:00",
+   "price": 81.33,
    "prev": 84.34,
-   "change": -3.06,
-   "changePct": -3.63,
+   "change": -3.01,
+   "changePct": -3.57,
    "contract": "CLG27.NYM"
   },
   {
@@ -129,11 +129,11 @@
    "sym": "BZH27.NYM",
    "name": "布蘭特原油",
    "date": "2026-12-23",
-   "time": "2026-12-24T05:09+08:00",
-   "price": 88.39,
+   "time": "2026-12-24T09:17+08:00",
+   "price": 88.46,
    "prev": 91.34,
-   "change": -2.95,
-   "changePct": -3.23,
+   "change": -2.88,
+   "changePct": -3.15,
    "contract": "BZH27.NYM"
   },
   {
@@ -143,11 +143,11 @@
    "date": "2026-12-23",
    "time": "2026-12-24T05:00+08:00",
    "price": 349.85,
-   "prev": 358.04,
-   "change": -8.19,
-   "changePct": -2.29,
-   "twdRate": 33.042,
-   "twdEquiv": 2311.9,
+   "prev": 347.09,
+   "change": 2.76,
+   "changePct": 0.8,
+   "twdRate": 33.066,
+   "twdEquiv": 2313.6,
    "twClose": 2065.0,
    "twDate": "2026-12-23",
    "premiumPct": 12.0
@@ -157,16 +157,16 @@
    "sym": "TWNZ26",
    "name": "富台期",
    "date": "2026-12-24",
-   "time": "2026-12-24T05:06+08:00",
-   "price": 3205.75,
+   "time": "2026-12-24T09:15+08:00",
+   "price": 3199.5,
    "prev": 3131.0,
-   "change": 74.75,
-   "changePct": 2.39,
+   "change": 68.5,
+   "changePct": 2.19,
    "contract": "TWNZ26.SGX",
-   "session": "夜間盤",
+   "session": "日間盤",
    "baseDate": "2026-12-23",
    "tmfBase": 37388.0,
-   "tmfEquiv": 38281
+   "tmfEquiv": 38206
   }
  ],
  "estimate": null,
