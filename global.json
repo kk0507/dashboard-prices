@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T05:21:31+08:00",
+ "generatedAt": "2026-12-25T09:21:23+08:00",
  "usSession": "2026-12-24",
  "items": [
   {
@@ -70,12 +70,12 @@
    "group": "asia",
    "sym": "^N225",
    "name": "日經225",
-   "date": "2026-12-24",
-   "time": "2026-12-24T14:45+08:00",
-   "price": 60615.39,
+   "date": "2026-12-25",
+   "time": "2026-12-25T09:06+08:00",
+   "price": 60467.25,
    "prev": 60196.6289,
-   "change": 418.7611,
-   "changePct": 0.7
+   "change": 270.6211,
+   "changePct": 0.45
   },
   {
    "group": "asia",
@@ -146,27 +146,27 @@
    "prev": 349.85,
    "change": -1.74,
    "changePct": -0.5,
-   "twdRate": 32.994,
-   "twdEquiv": 2297.1,
+   "twdRate": 32.982,
+   "twdEquiv": 2296.3,
    "twClose": 2120.0,
    "twDate": "2026-12-24",
-   "premiumPct": 8.4
+   "premiumPct": 8.3
   },
   {
    "group": "twFut",
    "sym": "TWNZ26",
    "name": "富台期",
    "date": "2026-12-25",
-   "time": "2026-12-25T05:06+08:00",
-   "price": 3191.5,
+   "time": "2026-12-25T09:05+08:00",
+   "price": 3175.25,
    "prev": 3208.0,
-   "change": -16.5,
-   "changePct": -0.51,
+   "change": -32.75,
+   "changePct": -1.02,
    "contract": "TWNZ26.SGX",
-   "session": "夜間盤",
+   "session": "日間盤",
    "baseDate": "2026-12-24",
    "tmfBase": 38303.0,
-   "tmfEquiv": 38106
+   "tmfEquiv": 37912
   }
  ],
  "estimate": null,
