@@ -1,7 +1,16 @@
 {
  "note": "上市三大法人買賣金額（億元，正＝買超、負＝賣超），來源：證交所三大法人買賣金額統計表（BFI82U）；foreign＝外資及陸資＋外資自營商；dealer＝自營商自行買賣＋避險；證交所事後可能修正，最近 5 天每次重抓。最新在前。",
- "updatedAt": "2026-12-28T23:33:56Z",
+ "updatedAt": "2026-12-29T07:21:43Z",
  "items": [
+  {
+   "date": "2026-12-29",
+   "foreign": 224.44,
+   "trust": 80.55,
+   "dealerSelf": 50.32,
+   "dealerHedge": 23.11,
+   "dealer": 73.43,
+   "total": 378.42
+  },
   {
    "date": "2026-12-28",
    "foreign": 17.06,
@@ -532,15 +541,6 @@
    "dealerHedge": -15.78,
    "dealer": 16.59,
    "total": 294.62
-  },
-  {
-   "date": "2026-09-30",
-   "foreign": 308.57,
-   "trust": 82.91,
-   "dealerSelf": 13.81,
-   "dealerHedge": -1.41,
-   "dealer": 12.4,
-   "total": 403.88
   }
  ]
 }
